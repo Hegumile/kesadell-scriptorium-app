@@ -1,1 +1,39 @@
-{"name":"Le Scriptorium de Kesadell","short_name":"Scriptorium","description":"Générateur de prénoms, familles et villes de Kesadell","lang":"fr","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#f5efe3","theme_color":"#6f2638","categories":["productivity","entertainment"],"icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "id": "/kesadell-scriptorium-app/",
+  "name": "Le Scriptorium de Kesadell",
+  "short_name": "Scriptorium",
+  "description": "Générateur de prénoms, familles et villes de Kesadell",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "/kesadell-scriptorium-app/",
+  "scope": "/kesadell-scriptorium-app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5efe3",
+  "theme_color": "#6f2638",
+  "categories": [
+    "productivity",
+    "entertainment"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
