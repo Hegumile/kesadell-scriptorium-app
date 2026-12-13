@@ -17,14 +17,16 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Récupérer les fichiers
-        uses: actions/checkout@v4
-      - name: Configurer Pages
-        uses: actions/configure-pages@v5
-      - name: Préparer le site
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/checkout@v4
+      - name: Générer les icônes
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y imagemagick
+          convert icon-source.png -resize 192x192! icon-192.png
+          convert icon-source.png -resize 512x512! icon-512.png
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: .
-      - name: Publier
-        id: deployment
+      - id: deployment
         uses: actions/deploy-pages@v4
